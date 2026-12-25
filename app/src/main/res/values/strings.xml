@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AngleDrag</string>
+    <string name="accessibility_service_label">AngleDrag Gesture Engine</string>
+    <string name="accessibility_service_description">Monitors active target package names you configure and dispatches exact 44°–45° redirected drag gestures or dual-photo visual target drags across your screen.</string>
+    <string name="channel_overlay_name">AngleDrag Overlay HUD</string>
+    <string name="channel_vision_name">AngleDrag Visual Tracker</string>
+</resources>

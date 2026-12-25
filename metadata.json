@@ -1,0 +1,6 @@
+{
+  "name": "AngleDrag",
+  "description": "Precision 44-45 degree diagonal drag redirector with floating overlay HUD, package-scoped Accessibility gesture automation, and dual-photo visual target tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
